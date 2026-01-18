@@ -1,0 +1,16 @@
+{
+  "name": "biospex-image-fetcher",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.913.0",
+    "@aws-sdk/client-sqs": "^3.913.0",
+    "axios": "^1.13.2",
+    "image-type": "^6.0.0",
+    "sharp": "^0.34.4"
+  }
+}
